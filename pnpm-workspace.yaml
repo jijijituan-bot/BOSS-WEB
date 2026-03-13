@@ -1,0 +1,7 @@
+# This project is not a monorepo, so we don't need workspace configuration
+# packages:
+#   - 'packages/*'
+
+# Build configuration
+onlyBuiltDependencies:
+  - esbuild
